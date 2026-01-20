@@ -4,11 +4,11 @@ using Amazon.SQS;
 using Amazon.SQS.Model;
 using Amazon.SimpleNotificationService;
 using Amazon.SimpleNotificationService.Model;
-using System.Text.Json;
 
 // Alias para resolver ambigüedad entre SQS y SNS MessageAttributeValue
 using SqsMessageAttributeValue = Amazon.SQS.Model.MessageAttributeValue;
 using SnsMessageAttributeValue = Amazon.SimpleNotificationService.Model.MessageAttributeValue;
+using System.Text.Json;
 
 namespace AwsMessagingDemo
 {
